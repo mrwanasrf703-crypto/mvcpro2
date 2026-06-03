@@ -1,0 +1,89 @@
+﻿@model WebApplication19.Models.Info
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Add Complaint</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f5f5f5;
+        }
+
+        .container {
+            width: 500px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Add Complaint</h2>
+
+        <form asp-action="Add" asp-controller="Home" method="post">
+
+            <label>Full Name</label>
+            <input asp-for="FullName" />
+
+            <label>Address</label>
+            <input asp-for="Address" />
+
+            <label>Age</label>
+            <input asp-for="Age" type="number" />
+
+            <label>Job</label>
+            <input asp-for="Job" />
+
+            <label>Phone Number</label>
+            <input asp-for="PhoneNumber" />
+
+            <label>Landline Number</label>
+            <input asp-for="LandlineNumber" />
+
+            <label>Problem Type</label>
+            <select asp-for="ProblemType">
+                <option>Internet Issue</option>
+                <option>Electricity Issue</option>
+                <option>Water Issue</option>
+                <option>Technical Support</option>
+                <option>Other</option>
+            </select>
+
+            <label>Complaint Details</label>
+            <textarea asp-for="ComplaintDetails"></textarea>
+
+            <button type="submit">Save Complaint</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

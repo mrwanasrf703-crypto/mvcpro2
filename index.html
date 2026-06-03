@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complaint System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    background:white;
+    width:500px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input-group{
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    resize:none;
+    height:100px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#007bff;
+    color:white;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+#message{
+    margin-top:15px;
+    text-align:center;
+    color:green;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Complaint Form</h2>
+
+    <form id="complaintForm">
+
+        <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" id="name" required>
+        </div>
+
+        <div class="input-group">
+            <label>Address</label>
+            <input type="text" id="address" required>
+        </div>
+
+        <div class="input-group">
+            <label>Age</label>
+            <input type="number" id="age" required>
+        </div>
+
+        <div class="input-group">
+            <label>Job</label>
+            <input type="text" id="job" required>
+        </div>
+
+        <div class="input-group">
+            <label>Phone Number</label>
+            <input type="tel" id="phone" required>
+        </div>
+
+        <div class="input-group">
+            <label>Landline Number</label>
+            <input type="tel" id="landline">
+        </div>
+
+        <div class="input-group">
+            <label>Problem Type</label>
+            <select id="problem" required>
+                <option value="">Select Problem</option>
+                <option>Internet Issue</option>
+                <option>Electricity Issue</option>
+                <option>Water Issue</option>
+                <option>Technical Support</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Complaint Details</label>
+            <textarea id="details" required></textarea>
+        </div>
+
+        <button type="submit">Save Complaint</button>
+
+    </form>
+
+    <div id="message"></div>
+
+</div>
+
+<script>
+document.getElementById("complaintForm")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    document.getElementById("message").innerHTML =
+    "Complaint received successfully. We will respond within 24 hours.";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>

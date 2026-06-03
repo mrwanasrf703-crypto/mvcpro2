@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Media_Center\\source\\repos\\WebApplication19\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{152EECAC-453A-4DF8-B086-47C409235D6B}|WebApplication19\\WebApplication19.csproj|c:\\users\\media_center\\source\\repos\\webapplication19\\webapplication19\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{152EECAC-453A-4DF8-B086-47C409235D6B}|WebApplication19\\WebApplication19.csproj|solutionrelative:webapplication19\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{152EECAC-453A-4DF8-B086-47C409235D6B}|WebApplication19\\WebApplication19.csproj|c:\\users\\media_center\\source\\repos\\webapplication19\\webapplication19\\views\\add\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{152EECAC-453A-4DF8-B086-47C409235D6B}|WebApplication19\\WebApplication19.csproj|solutionrelative:webapplication19\\views\\add\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Media_Center\\source\\repos\\WebApplication19\\WebApplication19\\Views\\add\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication19\\Views\\add\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Media_Center\\source\\repos\\WebApplication19\\WebApplication19\\Views\\add\\Index.cshtml",
+              "RelativeToolTip": "WebApplication19\\Views\\add\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T19:05:27.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Media_Center\\source\\repos\\WebApplication19\\WebApplication19\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication19\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Media_Center\\source\\repos\\WebApplication19\\WebApplication19\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication19\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T19:00:59.633Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
